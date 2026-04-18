@@ -1,0 +1,8 @@
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/event/get_my_first_login_date.php:0
+[13-Aug-2023 11:28:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/event/get_gacha_event.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18

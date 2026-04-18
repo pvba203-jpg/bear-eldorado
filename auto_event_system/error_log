@@ -1,0 +1,23 @@
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php:0
+[13-Aug-2023 11:27:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP Notice:  mysqli_connect(): send of 148 bytes failed with errno=32 Broken pipe in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php:0
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php:3
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php:0
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php:3
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 21
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php:0
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/auto_event_system/get_event_info.php:3
+[16-Aug-2023 20:35:39 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:21

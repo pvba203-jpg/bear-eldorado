@@ -1,0 +1,71 @@
+{
+  "success": 1,
+  "data": {
+    "point": 0,
+    "sumary": {
+      "id": 1,
+      "user_id": 1,
+      "game_id": "S1_QWRTYHXC",
+      "gold": 1000000000,
+      "ruby": 1000,
+      "cloud_point": 100,
+      "bonus_point": 1000,
+      "lang": 3,
+      "country": "VN",
+      "bgm": 1,
+      "effect_sound": 1,
+      "hp_bar": 0,
+      "level": 1,
+      "exp": 0,
+      "max_score": 0,
+      "attendance_date": 20221201,
+      "attendance_num": 0,
+      "hard_mode_data": "0,0,0,0,0,0,0,0,0,0",
+      "hard_mode_stage": 1,
+      "gacha_time": 1500000000000,
+      "pvp_count": 0,
+      "username": "QWRTYHXC",
+      "stage_data": "T,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X",
+      "package_end": "2023-08-02 12:49:39"
+    },
+    "chars": [
+      {
+        "id": 2297565,
+        "char_base_id": 69,
+        "exp": 0,
+        "max_level": 20,
+        "level": 1,
+        "position": 1,
+        "locked": 0,
+        "selected": 1,
+        "star": 1
+      }
+    ],
+    "stage_data": "T,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X,X",
+    "USER_NAME": "QWRTYHXC",
+    "HOST_ID": "S1_QWRTYHXC",
+    "upgrade_data": "1:1:1:1:1:10:1:30:60",
+    "hard_mode_data": "0,0,0,0,0,0,0,0,0,0",
+    "package_end": 1,
+    "event_arr": [
+      1,
+      1
+    ],
+    "stage_245": {
+      "count": 0,
+      "max": 10
+    },
+    "stage_250": {
+      "count": 0,
+      "max": 10
+    },
+    "stage_255": {
+      "count": 0,
+      "max": 10
+    },
+    "stage_260": {
+      "count": 0,
+      "max": 10
+    }
+  }
+}

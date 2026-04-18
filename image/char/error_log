@@ -1,0 +1,11 @@
+[08-Aug-2023 12:53:04 Asia/Ho_Chi_Minh] PHP Warning:  fopen(ally_00/ally_00_move_11.png): Failed to open stream: No such file or directory in /home/duytdefe/game.duytdefence.site/image/char/index.php on line 5
+[08-Aug-2023 12:53:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[08-Aug-2023 12:53:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/image/char/index.php:0
+[08-Aug-2023 12:53:04 Asia/Ho_Chi_Minh] PHP   2. download_image1($image_url = 'https://game.namdorado.com/image/char/ally_00/ally_00_move_11.png', $image_file = 'ally_00/ally_00_move_11.png') /home/duytdefe/game.duytdefence.site/image/char/index.php:25
+[08-Aug-2023 12:53:04 Asia/Ho_Chi_Minh] PHP   3. fopen($filename = 'ally_00/ally_00_move_11.png', $mode = 'w+') /home/duytdefe/game.duytdefence.site/image/char/index.php:5
+[08-Aug-2023 12:53:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: curl_setopt(): supplied argument is not a valid File-Handle resource in /home/duytdefe/game.duytdefence.site/image/char/index.php:9
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/image/char/index.php(9): curl_setopt()
+#1 /home/duytdefe/game.duytdefence.site/image/char/index.php(25): download_image1()
+#2 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/image/char/index.php on line 9

@@ -1,0 +1,18 @@
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/attendance_event/attendance_event.php:0
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): Error while reading greeting packet. PID=3122227 in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/attendance_event/attendance_event.php:0
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/attendance_event/attendance_event.php:3
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:18
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/attendance_event/attendance_event.php:0
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/attendance_event/attendance_event.php:3
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:18
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 20
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/attendance_event/attendance_event.php:0
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/attendance_event/attendance_event.php:3
+[13-Aug-2023 16:07:27 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:20

@@ -1,0 +1,474 @@
+[03-Aug-2023 21:22:24 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:22:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:22:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:22:29 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:22:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:22:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:22:36 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:22:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:22:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:22:39 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:22:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:22:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:22:47 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:22:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:22:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:23:48 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:23:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:23:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:24:07 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:24:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:24:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:24:09 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:24:09 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:24:09 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:27:18 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:27:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:27:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:29:39 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:29:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:29:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:30:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:30:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:30:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:30:09 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:30:09 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:30:09 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:30:11 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:30:11 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:30:11 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:31:19 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:31:19 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:31:19 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:32:47 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:32:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:32:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:33:33 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:33:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:33:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:37:08 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:37:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:37:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:39:10 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:39:10 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:39:10 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:41:14 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:41:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:41:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:42:45 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:42:45 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:42:45 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:43:01 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:43:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:43:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:43:16 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:43:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:43:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:43:17 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:43:17 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:43:17 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:43:20 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:43:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:43:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:43:54 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:43:54 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:43:54 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:44:04 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:44:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:44:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:44:06 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:44:06 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:44:06 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:44:07 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:44:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:44:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:44:08 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:44:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:44:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:44:34 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:44:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:44:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:44:35 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:44:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:44:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:45:14 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:45:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:45:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:47:36 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:47:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:47:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:47:37 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:47:37 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:47:37 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:47:41 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:47:41 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:47:41 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:49:01 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:49:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:49:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:49:22 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:49:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:49:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:50:48 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:50:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:50:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:53:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:53:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:53:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:54:33 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:54:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:54:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:56:13 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:56:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:56:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:56:28 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:56:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:56:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:56:48 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:56:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:56:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:57:35 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:57:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:57:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:58:01 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:58:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:58:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:58:03 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:58:03 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:58:03 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:58:06 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:58:06 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:58:06 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:58:07 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:58:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:58:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[03-Aug-2023 21:59:45 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[03-Aug-2023 21:59:45 Asia/Ho_Chi_Minh] PHP Stack trace:
+[03-Aug-2023 21:59:45 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:10:18 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[04-Aug-2023 10:10:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:10:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:16:10 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[04-Aug-2023 10:16:10 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:16:10 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:16:12 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[04-Aug-2023 10:16:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:16:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:16:13 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[04-Aug-2023 10:16:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:16:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:16:20 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[04-Aug-2023 10:16:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:16:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:17:55 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 47
+[04-Aug-2023 10:17:55 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:17:55 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:19:58 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:19:58 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:19:58 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:20:35 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:20:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:20:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:20:55 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:20:55 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:20:55 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:21:01 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:21:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:21:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:21:32 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:21:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:21:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:26:12 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:26:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:26:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:26:13 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:26:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:26:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:27:19 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:27:19 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:27:19 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:28:13 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:28:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:28:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:28:36 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:28:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:28:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:28:47 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:28:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:28:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[04-Aug-2023 10:29:18 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php on line 55
+[04-Aug-2023 10:29:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 10:29:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/select_charactors.php:0
+[09-Aug-2023 21:52:53 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * float in /home/duytdefe/game.duytdefence.site/Game.php:625
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/api/Server/upgrade_data.php(30): cal_upgrade()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/Game.php on line 625
+[10-Aug-2023 13:17:20 Asia/Ho_Chi_Minh] PHP Notice:  Object of class mysqli_result could not be converted to int in /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php on line 41
+[10-Aug-2023 13:17:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[10-Aug-2023 13:17:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php:0
+[10-Aug-2023 13:17:24 Asia/Ho_Chi_Minh] PHP Notice:  Object of class mysqli_result could not be converted to int in /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php on line 41
+[10-Aug-2023 13:17:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[10-Aug-2023 13:17:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php:0
+[10-Aug-2023 13:17:26 Asia/Ho_Chi_Minh] PHP Notice:  Object of class mysqli_result could not be converted to int in /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php on line 41
+[10-Aug-2023 13:17:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[10-Aug-2023 13:17:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php:0
+[10-Aug-2023 13:17:28 Asia/Ho_Chi_Minh] PHP Notice:  Object of class mysqli_result could not be converted to int in /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php on line 41
+[10-Aug-2023 13:17:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[10-Aug-2023 13:17:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php:0
+[10-Aug-2023 13:17:31 Asia/Ho_Chi_Minh] PHP Notice:  Object of class mysqli_result could not be converted to int in /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php on line 41
+[10-Aug-2023 13:17:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[10-Aug-2023 13:17:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php:0
+[10-Aug-2023 13:17:34 Asia/Ho_Chi_Minh] PHP Notice:  Object of class mysqli_result could not be converted to int in /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php on line 41
+[10-Aug-2023 13:17:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[10-Aug-2023 13:17:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/api/Server/unselect_charactors.php:0
+[12-Aug-2023 20:25:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/duytdefe/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/Game.php(18): mysqli_connect()
+#1 /home/duytdefe/eldorado.asako.dev/api/Server/get_server_time.php(3): require('/home/duytdefe/...')
+#2 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/Game.php on line 18
+[12-Aug-2023 20:25:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/duytdefe/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/Game.php(18): mysqli_connect()
+#1 /home/duytdefe/eldorado.asako.dev/api/Server/get_server_timestamp.php(3): require('/home/duytdefe/...')
+#2 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/Game.php on line 18
+[12-Aug-2023 20:25:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/duytdefe/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/Game.php(18): mysqli_connect()
+#1 /home/duytdefe/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php(3): require('/home/duytdefe/...')
+#2 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/Game.php on line 18
+[12-Aug-2023 20:25:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/duytdefe/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/Game.php(18): mysqli_connect()
+#1 /home/duytdefe/eldorado.asako.dev/api/Server/put_error_log.php(3): require('/home/duytdefe/...')
+#2 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/get_server_time.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/get_server_timestamp.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/put_error_log.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:39:14 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:39:14 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:39:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:39:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:39:30 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:39:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:39:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:39:43 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:39:43 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:39:43 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:42:22 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:42:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:42:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:46:23 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 10:46:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:46:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/check_ip_blocking.php:0
+[13-Aug-2023 10:57:12 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:57:12 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:57:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:57:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:57:56 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:57:56 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:57:56 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:58:11 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:58:11 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:58:11 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:58:40 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:58:40 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:58:40 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:59:01 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:59:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:59:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:59:22 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:59:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:59:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 10:59:39 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 10:59:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:59:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:02:23 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:02:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:02:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:02:46 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:02:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:02:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:04:07 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:04:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:04:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:04:25 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:04:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:04:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:04:51 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:04:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:04:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:05:32 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:05:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:05:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/unselect_charactors.php:0
+[13-Aug-2023 11:06:08 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:06:08 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:06:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:06:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:08:18 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:08:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:08:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:09:22 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:09:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:09:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:10:00 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:10:00 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:10:00 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:10:08 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:10:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:10:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:10:15 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:10:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:10:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:10:21 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:10:21 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:10:21 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:10:37 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:10:37 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:10:37 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:11:42 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:11:42 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:11:42 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:13:16 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:13:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:13:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:14:36 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:14:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:14:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:15:02 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:15:02 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:15:02 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:15:13 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:15:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:15:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:15:28 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:15:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:15:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:15:55 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:15:55 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:15:55 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:16:40 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:16:40 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:16:40 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:16:40 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:17:14 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:17:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:17:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:17:49 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:17:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:17:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:18:09 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:18:09 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:18:09 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:18:35 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:18:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:18:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:18:43 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:18:43 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:18:43 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:18:50 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:18:50 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:18:50 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:19:24 Asia/Ho_Chi_Minh] PHP Warning:  A non-numeric value encountered in /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php on line 49
+[13-Aug-2023 11:19:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:19:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php:0
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_server_time.php:0
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_server_timestamp.php:0
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php:0
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/check_app_validate.php:0
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_last_paymentday.php:0
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_user_pay_total_this_month.php:0
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_quest.php:0
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 11:21:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_scorewave_from_server_S3.php:0
+[13-Aug-2023 11:27:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/upgrade_data.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:41 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/unselect_charactors.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/unselect_charactors.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/api/Server/unselect_charactors.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/api/Server/get_server_time.php:0
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/api/Server/get_server_timestamp.php:0
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php:0
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/api/Server/put_error_log.php:0
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP Notice:  mysqli_connect(): send of 148 bytes failed with errno=32 Broken pipe in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_quest.php:0
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/api/Server/get_quest.php:3
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_quest.php:0
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/api/Server/get_quest.php:3
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 21
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/get_quest.php:0
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/api/Server/get_quest.php:3
+[16-Aug-2023 21:51:16 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:21
+[31-Aug-2023 20:24:20 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php on line 19
+[31-Aug-2023 20:24:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[31-Aug-2023 20:24:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php:0
+[31-Aug-2023 20:24:20 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php:19
+[31-Aug-2023 20:24:31 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php on line 19
+[31-Aug-2023 20:24:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[31-Aug-2023 20:24:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php:0
+[31-Aug-2023 20:24:31 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/api/Server/cnm_exist_host_in_server_with_name.php:19

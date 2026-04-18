@@ -1,0 +1,3 @@
+RewriteEngine on
+
+RewriteRule ^daily_run_count$ daily_run_count.php

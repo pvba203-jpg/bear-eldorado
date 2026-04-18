@@ -1,0 +1,46 @@
+{
+    "packages": [
+        {
+            "name": "wataridori/bias-random",
+            "version": "v0.1.0",
+            "version_normalized": "0.1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wataridori/bias-random.git",
+                "reference": "7b9b38db804a1071ccaa965d7a8e77faa4a461a3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wataridori/bias-random/zipball/7b9b38db804a1071ccaa965d7a8e77faa4a461a3",
+                "reference": "7b9b38db804a1071ccaa965d7a8e77faa4a461a3",
+                "shasum": ""
+            },
+            "time": "2015-03-18T12:28:12+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "wataridori\\BiasRandom\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0"
+            ],
+            "authors": [
+                {
+                    "name": "Tran Duc Thang",
+                    "email": "thangtd90@gmail.com"
+                }
+            ],
+            "description": "Random element(s) with weight",
+            "support": {
+                "issues": "https://github.com/wataridori/bias-random/issues",
+                "source": "https://github.com/wataridori/bias-random/tree/master"
+            },
+            "install-path": "../wataridori/bias-random"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

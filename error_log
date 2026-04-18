@@ -1,0 +1,1625 @@
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'duytdefe_eldorado'@'localhost' (using password: YES) in /home/duytdefe/game.duytdefence.site/Game.php on line 17
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/index.php:0
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP   2. require() /home/duytdefe/game.duytdefence.site/index.php:3
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'duytdefe_eldorado', $password = 'duytdefe_eldorad', $database = 'duytdefe_eldorado') /home/duytdefe/game.duytdefence.site/Game.php:17
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/duytdefe/game.duytdefence.site/Game.php on line 19
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/index.php:0
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP   2. require() /home/duytdefe/game.duytdefence.site/index.php:3
+[02-Aug-2023 13:11:39 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/duytdefe/game.duytdefence.site/Game.php:19
+[02-Aug-2023 16:12:22 Asia/Ho_Chi_Minh] PHP Deprecated:  mktime(): You should be using the time() function instead in /home/duytdefe/game.duytdefence.site/test.php on line 3
+[02-Aug-2023 16:12:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[02-Aug-2023 16:12:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[02-Aug-2023 16:12:22 Asia/Ho_Chi_Minh] PHP   2. mktime() /home/duytdefe/game.duytdefence.site/test.php:3
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP Warning:  unlink(image/ui/4_game/char): Is a directory in /home/duytdefe/game.duytdefence.site/test.php on line 11
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP   2. grab_image($url = 'https://game.namdorado.com/image/ui/4_game/char/ga_ally_0.jpg', $saveto = 'image/ui/4_game/char') /home/duytdefe/game.duytdefence.site/test.php:19
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP   3. unlink($filename = 'image/ui/4_game/char') /home/duytdefe/game.duytdefence.site/test.php:11
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP Warning:  fopen(image/ui/4_game/char): Failed to open stream: File exists in /home/duytdefe/game.duytdefence.site/test.php on line 13
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP   2. grab_image($url = 'https://game.namdorado.com/image/ui/4_game/char/ga_ally_0.jpg', $saveto = 'image/ui/4_game/char') /home/duytdefe/game.duytdefence.site/test.php:19
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP   3. fopen($filename = 'image/ui/4_game/char', $mode = 'x') /home/duytdefe/game.duytdefence.site/test.php:13
+[04-Aug-2023 11:00:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fwrite(): Argument #1 ($stream) must be of type resource, bool given in /home/duytdefe/game.duytdefence.site/test.php:14
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/test.php(14): fwrite()
+#1 /home/duytdefe/game.duytdefence.site/test.php(19): grab_image()
+#2 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/test.php on line 14
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP Warning:  unlink(image/ui/4_game/char): Is a directory in /home/duytdefe/game.duytdefence.site/test.php on line 11
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP   2. grab_image($url = 'https://game.namdorado.com/image/ui/4_game/char/ga_ally_0.jpg', $saveto = 'image/ui/4_game/char') /home/duytdefe/game.duytdefence.site/test.php:19
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP   3. unlink($filename = 'image/ui/4_game/char') /home/duytdefe/game.duytdefence.site/test.php:11
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP Warning:  fopen(image/ui/4_game/char): Failed to open stream: File exists in /home/duytdefe/game.duytdefence.site/test.php on line 13
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP   2. grab_image($url = 'https://game.namdorado.com/image/ui/4_game/char/ga_ally_0.jpg', $saveto = 'image/ui/4_game/char') /home/duytdefe/game.duytdefence.site/test.php:19
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP   3. fopen($filename = 'image/ui/4_game/char', $mode = 'x') /home/duytdefe/game.duytdefence.site/test.php:13
+[04-Aug-2023 11:00:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fwrite(): Argument #1 ($stream) must be of type resource, bool given in /home/duytdefe/game.duytdefence.site/test.php:14
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/test.php(14): fwrite()
+#1 /home/duytdefe/game.duytdefence.site/test.php(19): grab_image()
+#2 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/test.php on line 14
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP Warning:  unlink(image/ui/4_game/char/): Is a directory in /home/duytdefe/game.duytdefence.site/test.php on line 11
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP   2. grab_image($url = 'https://game.namdorado.com/image/ui/4_game/char/ga_ally_0.jpg', $saveto = 'image/ui/4_game/char/') /home/duytdefe/game.duytdefence.site/test.php:19
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP   3. unlink($filename = 'image/ui/4_game/char/') /home/duytdefe/game.duytdefence.site/test.php:11
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP Warning:  fopen(image/ui/4_game/char/): Failed to open stream: Is a directory in /home/duytdefe/game.duytdefence.site/test.php on line 13
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP   2. grab_image($url = 'https://game.namdorado.com/image/ui/4_game/char/ga_ally_0.jpg', $saveto = 'image/ui/4_game/char/') /home/duytdefe/game.duytdefence.site/test.php:19
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP   3. fopen($filename = 'image/ui/4_game/char/', $mode = 'x') /home/duytdefe/game.duytdefence.site/test.php:13
+[04-Aug-2023 11:01:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: fwrite(): Argument #1 ($stream) must be of type resource, bool given in /home/duytdefe/game.duytdefence.site/test.php:14
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/test.php(14): fwrite()
+#1 /home/duytdefe/game.duytdefence.site/test.php(19): grab_image()
+#2 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/test.php on line 14
+[09-Aug-2023 15:30:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare receive_exp_win() (previously declared in /home/duytdefe/game.duytdefence.site/Game.php:534) in /home/duytdefe/game.duytdefence.site/Game.php on line 544
+[09-Aug-2023 15:30:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[09-Aug-2023 15:30:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[09-Aug-2023 15:30:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare receive_exp_win() (previously declared in /home/duytdefe/game.duytdefence.site/Game.php:534) in /home/duytdefe/game.duytdefence.site/Game.php on line 544
+[09-Aug-2023 15:30:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[09-Aug-2023 15:30:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[09-Aug-2023 15:30:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare receive_exp_win() (previously declared in /home/duytdefe/game.duytdefence.site/Game.php:534) in /home/duytdefe/game.duytdefence.site/Game.php on line 544
+[09-Aug-2023 15:30:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[09-Aug-2023 15:30:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[09-Aug-2023 15:54:47 Asia/Ho_Chi_Minh] PHP Warning:  Array to string conversion in /home/duytdefe/game.duytdefence.site/test.php on line 9
+[09-Aug-2023 15:54:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[09-Aug-2023 15:54:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/test.php:0
+[09-Aug-2023 15:54:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: json_decode(): Argument #1 ($json) must be of type string, array given in /home/duytdefe/game.duytdefence.site/test.php:9
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/test.php(9): json_decode()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/test.php on line 9
+[09-Aug-2023 20:42:57 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected single-quoted string "D", expecting "]" in /home/duytdefe/game.duytdefence.site/Game.php on line 587
+[13-Aug-2023 10:20:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:57 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:57 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:57 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:20:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:21:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:21:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:21:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:21:20 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:22:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:23:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:24:57 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:25:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:26:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:27:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:27:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:27:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:27:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:27:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:28:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:28:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:29:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:29:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:29:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:29:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:29:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 10:30:05 Asia/Ho_Chi_Minh] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/asakodev/eldorado.asako.dev/Game.php on line 396
+[13-Aug-2023 10:30:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 10:30:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[13-Aug-2023 11:27:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:53 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:53 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:27:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 11:28:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/index.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): Error while reading greeting packet. PID=2041357 in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:18
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/asakodev/eldorado.asako.dev/Game.php on line 18
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:18
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 20
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[13-Aug-2023 13:53:07 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:20
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:21 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:24 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:24 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:37 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:37 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:38 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:42 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:43 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:44 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:44 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:45 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:45 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:45 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:45 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:50 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:50 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:53 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:53 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:53 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:54 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:54 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:56 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:56 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:59 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:59 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:46:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:46:59 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:46:59 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:00 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:02 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:03 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:09 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:10 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:10 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:10 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:10 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:11 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:11 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:13 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:17 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:19 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:20 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:21 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:24 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:26 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:27 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:30 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:32 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:33 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:33 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:37 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:37 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:37 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:37 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:40 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:40 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:40 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:40 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:40 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:40 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:41 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:41 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:41 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:42 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:42 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:42 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:42 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:43 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:43 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:43 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:43 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:45 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:45 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:45 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:45 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:46 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:46 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:47 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:50 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:51 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Cannot redeclare str_contains() in /home/duytdefe/el.asako.dev/Game.php on line 1042
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP Stack trace:
+[14-Aug-2023 14:47:52 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/el.asako.dev/index.php:0
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP Notice:  mysqli_connect(): send of 148 bytes failed with errno=32 Broken pipe in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 21
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[16-Aug-2023 21:51:15 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:21
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): Error while reading greeting packet. PID=2516677 in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 21
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP Stack trace:
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[17-Aug-2023 13:14:35 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:21
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP Notice:  mysqli_connect(): send of 148 bytes failed with errno=32 Broken pipe in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP Stack trace:
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2006): MySQL server has gone away in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP Stack trace:
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[17-Aug-2023 15:20:00 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 21
+[17-Aug-2023 15:20:01 Asia/Ho_Chi_Minh] PHP Stack trace:
+[17-Aug-2023 15:20:01 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[17-Aug-2023 15:20:01 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[17-Aug-2023 15:20:01 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:21
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_connect(): (HY000/2002): No such file or directory in /home/asakodev/eldorado.asako.dev/Game.php on line 19
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP   3. mysqli_connect($host = 'localhost', $user = 'asakodev_el', $password = 'asakodev_el', $database = 'asakodev_el') /home/asakodev/eldorado.asako.dev/Game.php:19
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_set_charset() expects parameter 1 to be mysqli, bool given in /home/asakodev/eldorado.asako.dev/Game.php on line 21
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/index.php:0
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP   2. require() /home/asakodev/eldorado.asako.dev/index.php:3
+[31-Aug-2023 04:36:34 Asia/Ho_Chi_Minh] PHP   3. mysqli_set_charset($link = FALSE, $charset = 'utf8mb4') /home/asakodev/eldorado.asako.dev/Game.php:21

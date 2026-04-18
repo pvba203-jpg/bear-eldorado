@@ -1,0 +1,28 @@
+{
+    "short_name": "El Dorado",
+    "name": "El Dorado",
+    "icons": [
+        {
+            "src": "/image/logo/logo.png",
+            "type": "image/logo",
+            "sizes": "512x512"
+        }
+    ],
+    "start_url": "https://el.asako.dev",
+    "background_color": "#3367D6",
+    "display": "fullscreen",
+    "orientation": "landscape",
+    "description": "El Dorado là game phòng thủ kể về câu chuyện của những người bạn đi tìm thành phố hoàng kim",
+    "screenshots": [
+        {
+            "src": "/image/logo/intro_bg.jpg",
+            "type": "image/jpg",
+            "sizes": "1280x720"
+        },
+        {
+            "src": "/image/logo/intro_bg_before.jpg",
+            "type": "image/jpg",
+            "sizes": "1280x720"
+        }
+    ]
+}

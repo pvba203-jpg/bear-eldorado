@@ -1,0 +1,100 @@
+{
+    "gold": [
+        -1,
+        100000,
+        200000,
+        400000,
+        700000,
+        1100000,
+        1800000
+    ],
+    "probability": [
+        [
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        [
+            -1,
+            80,
+            20,
+            100
+        ],
+        [
+            -1,
+            20,
+            80,
+            100
+        ],
+        [
+            -1,
+            5,
+            95,
+            100
+        ],
+        [
+            -1,
+            1,
+            99,
+            100
+        ],
+        [
+            -1,
+            5,
+            95,
+            100
+        ],
+        [
+            -1,
+            5,
+            95,
+            100
+        ]
+    ],
+    "probability_sangjungha": [
+        -1,
+        60,
+        30,
+        10
+    ],
+    "mileage": [
+        {},
+        {
+            "num": 0,
+            "success100_num": 5,
+            "acc_success": 0,
+            "acc_tot": 0
+        },
+        {
+            "num": 0,
+            "success100_num": 5,
+            "acc_success": 0,
+            "acc_tot": 0
+        },
+        {
+            "num": 0,
+            "success100_num": 5,
+            "acc_success": 0,
+            "acc_tot": 0
+        },
+        {
+            "num": 0,
+            "success100_num": 5,
+            "acc_success": 0,
+            "acc_tot": 0
+        },
+        {
+            "num": 0,
+            "success100_num": -1,
+            "acc_success": 0,
+            "acc_tot": 0
+        },
+        {
+            "num": 0,
+            "success100_num": -1,
+            "acc_success": 0,
+            "acc_tot": 0
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+{
+    "require": {
+        "wataridori/bias-random": "^0.1.0"
+    }
+}

@@ -1,0 +1,54 @@
+[12-Aug-2023 11:29:08 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $r_id in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 65
+[12-Aug-2023 11:29:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[12-Aug-2023 11:29:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:0
+[12-Aug-2023 11:29:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:30
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(30): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 30
+[12-Aug-2023 11:29:23 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $r_id in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 65
+[12-Aug-2023 11:29:23 Asia/Ho_Chi_Minh] PHP Stack trace:
+[12-Aug-2023 11:29:23 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:0
+[12-Aug-2023 11:29:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:30
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(30): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 30
+[12-Aug-2023 11:31:29 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $r_id in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 63
+[12-Aug-2023 11:31:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[12-Aug-2023 11:31:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:0
+[12-Aug-2023 11:31:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:28
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(28): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 28
+[12-Aug-2023 11:32:57 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:30
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(30): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 30
+[12-Aug-2023 11:35:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:29
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(29): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 29
+[12-Aug-2023 11:40:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:31
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(31): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 31
+[12-Aug-2023 12:02:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:31
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(31): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 31
+[12-Aug-2023 12:05:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php:32
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php(32): mysqli_fetch_assoc()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/reward/del_reward_sn_all.php on line 32
+[13-Aug-2023 11:27:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function mysqli_connect() in /home/asakodev/eldorado.asako.dev/Game.php:18
+Stack trace:
+#0 /home/asakodev/eldorado.asako.dev/reward/get_reward2_mailbox.php(3): require()
+#1 {main}
+  thrown in /home/asakodev/eldorado.asako.dev/Game.php on line 18

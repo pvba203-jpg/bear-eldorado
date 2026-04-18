@@ -1,0 +1,713 @@
+[07-Aug-2023 19:33:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Class "wataridori" not found in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 9
+[07-Aug-2023 19:33:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Class "wataridori" not found in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 9
+[07-Aug-2023 19:34:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Class "BiasRandom" not found in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 9
+[07-Aug-2023 19:34:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Class "wataridori" not found in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 7
+[07-Aug-2023 19:47:05 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $rand_chars in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 105
+[07-Aug-2023 19:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:0
+[07-Aug-2023 19:47:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 105
+[07-Aug-2023 19:47:05 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:47:05 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:0
+[07-Aug-2023 19:47:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:107
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php(107): count()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 107
+[07-Aug-2023 19:47:43 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected token ";", expecting ")" in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 105
+[07-Aug-2023 19:47:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:107
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php(107): count()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 107
+[07-Aug-2023 19:48:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:107
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php(107): count()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 107
+[07-Aug-2023 19:50:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:107
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php(107): count()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 107
+[07-Aug-2023 19:50:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:105
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php(105): count()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 105
+[07-Aug-2023 19:51:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php:105
+Stack trace:
+#0 /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php(105): count()
+#1 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/gacha_charactor.php on line 105
+[07-Aug-2023 19:57:04 Asia/Ho_Chi_Minh] PHP Warning:  Array to string conversion in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 26
+[07-Aug-2023 19:57:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:57:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/test.php:0
+[07-Aug-2023 19:57:11 Asia/Ho_Chi_Minh] PHP Warning:  Array to string conversion in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 26
+[07-Aug-2023 19:57:11 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:57:11 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/test.php:0
+[07-Aug-2023 19:57:12 Asia/Ho_Chi_Minh] PHP Warning:  Array to string conversion in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 26
+[07-Aug-2023 19:57:12 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:57:12 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/test.php:0
+[07-Aug-2023 19:57:36 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key 20 in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 26
+[07-Aug-2023 19:57:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:57:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/test.php:0
+[07-Aug-2023 19:57:42 Asia/Ho_Chi_Minh] PHP Warning:  Array to string conversion in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 26
+[07-Aug-2023 19:57:42 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:57:42 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/test.php:0
+[07-Aug-2023 19:57:55 Asia/Ho_Chi_Minh] PHP Warning:  Array to string conversion in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 23
+[07-Aug-2023 19:57:55 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:57:55 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/test.php:0
+[07-Aug-2023 19:58:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to private method wataridori\BiasRandom\BiasRandom::getRandom() from global scope in /home/duytdefe/game.duytdefence.site/gacha/test.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 23
+[07-Aug-2023 19:58:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to private method wataridori\BiasRandom\BiasRandom::getRandom() from global scope in /home/duytdefe/game.duytdefence.site/gacha/test.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 23
+[07-Aug-2023 19:58:54 Asia/Ho_Chi_Minh] PHP Warning:  Array to string conversion in /home/duytdefe/game.duytdefence.site/gacha/test.php on line 19
+[07-Aug-2023 19:58:54 Asia/Ho_Chi_Minh] PHP Stack trace:
+[07-Aug-2023 19:58:54 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/duytdefe/game.duytdefence.site/gacha/test.php:0
+[12-Aug-2023 20:12:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '2493' for key 'PRIMARY' in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php:114
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php(114): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php on line 114
+[12-Aug-2023 20:12:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '2500' for key 'PRIMARY' in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php:165
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php(165): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php on line 165
+[12-Aug-2023 20:52:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '3290' for key 'PRIMARY' in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php:456
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php(456): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php on line 456
+[12-Aug-2023 22:27:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '4546' for key 'PRIMARY' in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php:456
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php(456): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php on line 456
+[12-Aug-2023 23:47:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '5781' for key 'PRIMARY' in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php:456
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php(456): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php on line 456
+[13-Aug-2023 06:39:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '6975' for key 'PRIMARY' in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php:114
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php(114): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php on line 114
+[13-Aug-2023 09:38:20 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '9287' for key 'PRIMARY' in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php:114
+Stack trace:
+#0 /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php(114): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/eldorado.asako.dev/gacha/gacha_charactor.php on line 114
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 15:54:14 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:11:08 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:30:07 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:43:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 16:49:39 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:51:44 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:52:57 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:55:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 17:55:48 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:11:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:20:18 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:21:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 18:55:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:10:06 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:10:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:13:31 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 62
+[13-Aug-2023 19:13:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:13:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:14:16 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:15:36 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 4 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 54
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:56
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:16:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 19:16:22 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 3 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 56
+[13-Aug-2023 19:16:22 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 19:16:22 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:17:40 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 88
+[13-Aug-2023 20:17:40 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:17:40 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:20 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:19:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:20 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 90
+[13-Aug-2023 20:19:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:24 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:19:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:24 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 90
+[13-Aug-2023 20:19:24 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:24 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:29 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:19:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:29 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 90
+[13-Aug-2023 20:19:29 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:29 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:34 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:19:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:34 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 90
+[13-Aug-2023 20:19:34 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:34 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:44 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:19:44 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:44 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:19:44 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 90
+[13-Aug-2023 20:19:44 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:19:44 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:20:03 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:20:03 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:20:03 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:20:03 Asia/Ho_Chi_Minh] PHP Notice:  Array to string conversion in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 90
+[13-Aug-2023 20:20:03 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:20:03 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:20:49 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 0 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:20:49 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:20:49 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:22:06 Asia/Ho_Chi_Minh] PHP Notice:  Undefined offset: 0 in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 82
+[13-Aug-2023 20:22:06 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:22:06 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: e in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 131
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 131
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:131
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: e in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 131
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 131
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 133
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   2. count($var = NULL) /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:133
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php on line 133
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP Stack trace:
+[13-Aug-2023 20:43:20 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/gacha/gacha_item.php:0
+[14-Aug-2023 14:59:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '47896' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:04:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48318' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:04:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48323' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:04:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48323' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:04:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '80408' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:04:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48428' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:05:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48520' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:05:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48520' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:06:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48646' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:06:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48671' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:07:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '48923' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:09:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '80675' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:115
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(115): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 115
+[14-Aug-2023 15:14:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '49614' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:14:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '49676' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:15:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '49731' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:18:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '49930' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:20:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '81378' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:20:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '81445' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:20:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '50191' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:22:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '81566' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:23:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '81671' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:23:40 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '81682' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:27:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '81776' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:29:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '81885' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:30:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '50942' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:36:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '51408' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:36:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '51417' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:36:40 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '51481' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:37:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '51563' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:37:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '51616' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:38:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '82271' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:39:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '51918' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:39:24 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '51936' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:39:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '82374' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:40:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52044' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:40:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52139' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:41:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52282' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:41:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '82526' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:115
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(115): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 115
+[14-Aug-2023 15:41:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52298' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:42:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '82584' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:42:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52487' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:43:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52524' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:44:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52655' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:45:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52699' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:46:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '52852' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 15:49:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '82960' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 15:59:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '53958' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:00:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '53985' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:04:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '54294' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:08:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '54482' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:09:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '54570' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:15:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '54992' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:15:53 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '55062' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:20:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '55442' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:21:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '55543' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:24:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '84045' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 16:25:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '84110' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 16:26:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '55866' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:26:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '55918' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:27:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '56121' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:27:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '56170' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:28:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '56186' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:28:25 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '84273' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:115
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(115): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 115
+[14-Aug-2023 16:29:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '84326' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 16:29:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '84340' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:115
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(115): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 115
+[14-Aug-2023 16:29:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '84391' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 16:30:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '84437' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php:457
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php(457): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_charactor.php on line 457
+[14-Aug-2023 16:32:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '56629' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252
+[14-Aug-2023 16:37:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '57097' for key 'PRIMARY' in /home/duytdefe/el.asako.dev/gacha/gacha_item.php:252
+Stack trace:
+#0 /home/duytdefe/el.asako.dev/gacha/gacha_item.php(252): mysqli_query()
+#1 {main}
+  thrown in /home/duytdefe/el.asako.dev/gacha/gacha_item.php on line 252

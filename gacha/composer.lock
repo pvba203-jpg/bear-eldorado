@@ -1,0 +1,56 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "5e9e67f2189d85d3ded0abec47d7460a",
+    "packages": [
+        {
+            "name": "wataridori/bias-random",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wataridori/bias-random.git",
+                "reference": "7b9b38db804a1071ccaa965d7a8e77faa4a461a3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wataridori/bias-random/zipball/7b9b38db804a1071ccaa965d7a8e77faa4a461a3",
+                "reference": "7b9b38db804a1071ccaa965d7a8e77faa4a461a3",
+                "shasum": ""
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "wataridori\\BiasRandom\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0"
+            ],
+            "authors": [
+                {
+                    "name": "Tran Duc Thang",
+                    "email": "thangtd90@gmail.com"
+                }
+            ],
+            "description": "Random element(s) with weight",
+            "support": {
+                "issues": "https://github.com/wataridori/bias-random/issues",
+                "source": "https://github.com/wataridori/bias-random/tree/master"
+            },
+            "time": "2015-03-18T12:28:12+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": [],
+    "platform-dev": [],
+    "plugin-api-version": "2.3.0"
+}

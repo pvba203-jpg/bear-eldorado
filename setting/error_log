@@ -1,0 +1,28 @@
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/setting/change_name.php on line 40
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/setting/change_name.php:0
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/setting/change_name.php:40
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/setting/change_name.php on line 40
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP Stack trace:
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/setting/change_name.php:0
+[18-Aug-2023 20:23:04 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/setting/change_name.php:40
+[18-Aug-2023 20:23:06 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/setting/change_name.php on line 40
+[18-Aug-2023 20:23:06 Asia/Ho_Chi_Minh] PHP Stack trace:
+[18-Aug-2023 20:23:06 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/setting/change_name.php:0
+[18-Aug-2023 20:23:06 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/setting/change_name.php:40
+[21-Aug-2023 20:04:25 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/setting/change_name.php on line 40
+[21-Aug-2023 20:04:25 Asia/Ho_Chi_Minh] PHP Stack trace:
+[21-Aug-2023 20:04:25 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/setting/change_name.php:0
+[21-Aug-2023 20:04:25 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/setting/change_name.php:40
+[21-Aug-2023 20:04:28 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/setting/change_name.php on line 40
+[21-Aug-2023 20:04:28 Asia/Ho_Chi_Minh] PHP Stack trace:
+[21-Aug-2023 20:04:28 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/setting/change_name.php:0
+[21-Aug-2023 20:04:28 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/setting/change_name.php:40
+[21-Aug-2023 20:04:31 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/setting/change_name.php on line 40
+[21-Aug-2023 20:04:31 Asia/Ho_Chi_Minh] PHP Stack trace:
+[21-Aug-2023 20:04:31 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/setting/change_name.php:0
+[21-Aug-2023 20:04:31 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/setting/change_name.php:40
+[27-Aug-2023 06:45:15 Asia/Ho_Chi_Minh] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/asakodev/eldorado.asako.dev/setting/change_name.php on line 40
+[27-Aug-2023 06:45:15 Asia/Ho_Chi_Minh] PHP Stack trace:
+[27-Aug-2023 06:45:15 Asia/Ho_Chi_Minh] PHP   1. {main}() /home/asakodev/eldorado.asako.dev/setting/change_name.php:0
+[27-Aug-2023 06:45:15 Asia/Ho_Chi_Minh] PHP   2. mysqli_num_rows($result = FALSE) /home/asakodev/eldorado.asako.dev/setting/change_name.php:40
